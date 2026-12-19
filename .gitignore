@@ -65,5 +65,10 @@ token.json
 # DAST scan output (scripts/security/dast.ts) — never commit scan results
 nuclei-results.json
 
-# Claude Code local session state (e.g. .claude/worktrees/ used by git-worktree-based sessions)
-.claude/
+# Claude Code local session state (worktrees and personal settings); the rest of .claude/ (shared settings, agents, hooks) is tracked
+.claude/worktrees/
+.claude/settings.local.json
+
+# Private keys; blueprint merge leftovers
+*.key
+*.blueprint-new
